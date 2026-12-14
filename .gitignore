@@ -1,0 +1,31 @@
+*.log
+secrets.txt
+
+# Ignore everything unless explicitly allowed
+/*
+
+# Lab 3 submission files
+!/.gitignore
+!/README.md
+!/AI_USAGE.md
+!/COMPARISON.md
+
+# Reproducible environment
+!/environment.yml
+
+# Original synthetic datasets
+!/messy_samples.csv
+!/messy_sequences.fasta
+
+# Python scripts
+!/clean_samples.py
+!/clean_sequences.py
+!/make_analytic_table.py
+
+# Regex-cleaned outputs
+!/samples_regex.csv
+!/sequences_regex.csv
+
+# AI-cleaned outputs
+!/samples_ai.csv
+!/sequences_ai.csv
